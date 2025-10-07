@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Update</title>
+  <style>
+    body { background-color: rgb(151, 150, 150); }
+    .container { padding: 20px; margin-top: 60px; margin-left: 200px; }
+    form input { margin: 5px; padding: 8px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Update Record</h1>
+    <form action="/updateData" method="post">
+      <input type="text" name="id" value="<%= test[0].id %>" readonly>
+      <input type="text" name="name" value="<%= test[0].UserName %>" required>
+      <input type="email" name="email" value="<%= test[0].Email %>" required>
+      <input type="submit" value="Update">
+    </form>
+  </div>
+</body>
+</html>

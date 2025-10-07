@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Registration Form</title>
+ <style>
+  body {
+    background-image: url("pexels-henry-&-co-1939485.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    font-family: Arial, sans-serif;
+    color: #000;
+  }
+
+  header {
+    text-align: center;
+    background-color: rgb(121, 119, 218);
+    border: 3px groove purple;
+    padding: 10px;
+  }
+
+  .main {
+    border: 3px solid #5f5f5f;
+    margin: 5% 10%;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.85);
+    border-radius: 15px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  table {
+    width: 100%;
+    border-spacing: 10px;
+  }
+
+  td {
+    padding: 10px;
+  }
+
+  #submitbutton {
+    border: 2px inset rgb(65, 49, 209);
+    border-radius: 30px;
+    width: 100px;
+    height: 30px;
+    background-color: rgb(121, 119, 218);
+    cursor: pointer;
+  }
+
+  input, select {
+    border-radius: 30px;
+    padding: 5px 10px;
+    width: 100%;
+  }
+
+  footer {
+    text-align: center;
+    margin-top: 20px;
+  }
+
+  marquee {
+    color: red;
+    font-weight: bold;
+  }
+ </style>
+</head>
+<body>
+ <header>
+   <h2>Registration Form</h2>
+ </header>
+
+ <div class="main">
+   <form>
+     <table>
+       <tr>
+         <td><label for="uname">User name:</label></td>
+         <td><input type="text" id="uname" placeholder="Enter user name" required></td>
+       </tr>
+       <tr>
+         <td><label for="email">Email:</label></td>
+         <td><input type="email" id="email" placeholder="Enter email" required></td>
+       </tr>
+       <tr>
+         <td><label for="password">Password:</label></td>
+         <td><input type="password" id="password" placeholder="Enter password" required></td>
+       </tr>
+       <tr>
+         <td><label for="number">Phone No:</label></td>
+         <td><input type="number" id="number" placeholder="Enter phone number" required></td>
+       </tr>
+       <tr>
+         <td><label for="domain">Select domain:</label></td>
+         <td>
+           <select id="domain" required>
+             <option value="">Please select one</option>
+             <option value="front-end">Front-end</option>
+             <option value="back-end">Back-end</option>
+             <option value="machine-learning">Machine Learning</option>
+             <option value="cloud">Cloud</option>
+           </select>
+         </td>
+       </tr>
+     </table>
+     <br>
+     <div style="text-align: center;">
+       <button type="submit" id="submitbutton">Submit</button>
+     </div>
+   </form>
+ </div>
+
+ <footer>
+   <marquee>NOTE<sup>*</sup> Students are requested to fill the form with correct information</marquee>
+ </footer>
+</body>
+</html>
